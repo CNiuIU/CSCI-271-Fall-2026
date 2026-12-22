@@ -1,0 +1,2 @@
+14. Vowel Counter  ( 6 pts)
+Write a program that asks the user to enter a sentence (use getline), counts the vowels a, e, i, o, u (upper or lower case), and prints the count.
