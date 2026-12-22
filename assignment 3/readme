@@ -1,0 +1,14 @@
+Write a C++ program called eligibility.cpp that checks whether someone qualifies for a discount. 
+☐  Ask the user for their age (an integer). 
+☐  Ask whether they're a member, entered as 1 for yes or 0 for no. 
+☐  A person qualifies if their age is 60 or older, OR if they're 18+ AND a member. 
+☐  This means combining && and || in one condition — use parentheses to make your intent 
+clear, e.g. (age >= 18 && isMember == 1). 
+☐  Print whether they qualify or not, clearly.
+
+Temp Check
+☐  Ask the user to enter a temperature (as an integer) using cin. 
+☐  Use an if / else if / else chain to classify it using these rules: 
+Below 32 → “Freezing”     32–59 → “Cold”     60–75 → “Mild”     76 and above → “Hot” 
+☐  Print the classification clearly, e.g. “That's Mild.” 
+
