@@ -1,0 +1,25 @@
+Problem 1: Test Score Statistics  (7 pts) 
+Write a C++ program called score_stats.cpp that reads 5 test scores into an array and reports some statistics about them.
+☐  Declare const int SIZE = 5; and an int array of that size.
+☐  Use a for loop to read the 5 scores from the user with cin.
+☐  Use loops to compute the sum, the highest score, and the lowest score (start your max and min from the first element).
+☐  Compute the average as a double — use static_cast<double> so the decimal part isn't lost.
+☐  Print all the scores on one line, then the sum, average, highest, and lowest, each clearly labeled.
+
+
+Problem 2: Search & Count  (7 pts)  
+Write a C++ program called search_count.cpp that searches a fixed array for a number the user chooses.
+☐  Start with exactly this array: int data[10] = {7, 12, 5, 12, 40, 3, 12, 8, 21, 5};  (use const int SIZE = 10;).
+☐  Ask the user for a target number using cin.
+☐  Use a sentinel (foundIndex = -1) to record the index of the FIRST match, and a counter to track how many times the target appears.
+☐  If found, print the first index and the number of occurrences. If not, print that it was not found.
+
+
+Think about how to make sure foundIndex only gets set ONCE, on the first match — not overwritten by later matches.
+Problem 3: Array Utilities with Functions  ( 8pts)  
+Write a C++ program called array_utils.cpp that uses three functions to work with an array passed in from main.
+☐  In main, create: const int SIZE = 6; int values[SIZE] = {14, 3, 27, 9, 50, 21};
+☐  Write void printForward(const int arr[], int size) — prints the elements in order.
+☐  Write void printReverse(const int arr[], int size) — prints the elements from last to first.
+☐  Write int countAbove(const int arr[], int size, int limit) — returns how many elements are greater than limit. main asks the user for the limit and prints the result.
+☐  Every function must use its size parameter for its loop bound — no hardcoded 6 inside the functions.
