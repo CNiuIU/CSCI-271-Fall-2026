@@ -1,0 +1,13 @@
+Problem 1: Multiplication Table  (10 pts)  
+Write a C++ program called mult_table.cpp that prints a multiplication table for a number the user enters.
+☐  Ask the user to enter a whole number using cin.
+☐  Use a for loop to multiply that number by 1 through 10.
+☐  Print one line per multiplication, e.g. “7 x 1 = 7”, all the way through “7 x 10 = 70”.
+
+
+Problem 2: Menu Choice Validation  (12 pts)  
+Write a C++ program called menu_validate.cpp that asks the user to enter a menu choice and won't move on until they enter a valid one.
+☐  Use a do...while loop, since the prompt must show at least once no matter what.
+☐  Ask the user to enter a choice: 1, 2, or 3.
+☐  If the number entered is NOT 1, 2, or 3, print “Invalid choice, try again.” and re-prompt.
+☐  Once a valid choice is entered, print “You selected option X.” with the number they chose.
