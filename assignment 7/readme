@@ -1,0 +1,20 @@
+Problem 1: Binary Search  (8 pts) 
+Write a C++ program called binary_search.cpp that searches a sorted array for a number the user chooses.
+☐  Start with: const int SIZE = 8; int arr[SIZE] = {11, 22, 33, 44, 55, 66, 77, 88};
+☐  Ask the user for a target number using cin.
+☐  Use low = 0, high = SIZE - 1, and foundIndex = -1, then a while (low <= high) loop that checks the middle element (mid = (low + high) / 2).
+☐  If arr[mid] is the target, save the index in foundIndex and stop. If it is smaller, move low up; if it is larger, move high down.
+☐  After the loop, print the index if found, or “not found” if foundIndex is still -1.
+Example interaction:
+Enter a number to search for: 77
+77 found at index 6
+ 
+Enter a number to search for: 50
+50 not found
+Run it twice: once with a number that IS in the array and once with a number that is NOT.
+Problem 3: Vector Grade Tracker  (9 pts) 
+Write a C++ program called grade_tracker.cpp that stores grades in a vector.
+☐  Add #include <vector> and declare an empty vector<int> grades;
+☐  Ask how many grades the user wants to enter, then use a for loop with push_back to add each one to the vector.
+☐  Print all the grades on one line using a range-based for loop: for (int g : grades).
+☐  Compute and print the count (grades.size()), the average as a double (use static_cast<double>), and the highest grade.
